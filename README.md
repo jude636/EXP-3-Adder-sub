@@ -142,7 +142,8 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ### Output
 
-![Uploading DLCD 3.jpeg…]()
+<img width="1600" height="817" alt="DLCD 3" src="https://github.com/user-attachments/assets/6c9179bb-2ef6-44c5-90bb-565e1e4a6673" />
+
 
 ### Viva-Voce Questions
 
